@@ -1,0 +1,20 @@
+{
+	"autoload": {
+	    "psr-4": {
+	        "SparkPHP\\": "sparkphp/",
+	        "App\\": "controllers/",
+	        "Helpers\\": "helpers/"
+	    }
+	},
+	"require": {
+		"rakit/validation": "^1.4",
+		"erusev/parsedown": "^1.7",
+		"psr/log": "^3.0",
+		"vlucas/phpdotenv": "^5.6"
+	},
+	"config": {
+		"allow-plugins": {
+			"php-http/discovery": true
+		}
+	}
+}

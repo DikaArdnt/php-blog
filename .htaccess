@@ -1,0 +1,21 @@
+# Example
+
+Options -MultiViews
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteBase /
+
+# Serve existing files under /public/ directly or through root
+RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -f
+RewriteRule ^(.*)$ /public/$1 [L]
+
+# Block direct access to any PHP file except /index.php and install.php (conditionally)
+RewriteCond %{REQUEST_URI} !^/index\.php$
+RewriteCond %{REQUEST_URI} !^/install\.php$
+RewriteRule \.php$ - [F,L]
+
+# Route everything else through index.php (preserve query string)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L,QSA]

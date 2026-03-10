@@ -1,0 +1,11 @@
+# Environment files
+.env
+
+# PHP
+/vendor
+
+# Vercel
+.vercel
+
+# Lock files
+composer.lock

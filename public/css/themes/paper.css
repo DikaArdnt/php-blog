@@ -1,0 +1,31 @@
+@import './typography.css';
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&display=swap');
+
+:root {
+  --color-border: #d8d5ce;
+  --color-text-primary: #2c2b29;
+  --color-text-secondary: #4b4a47;
+  --color-subtitle: #6a6864;
+  --color-meta: #8c8a86;
+  --color-bg: #fefcf9;
+  --color-bg-secondary: #f6f3ee;
+  --color-bg-hover: #e9e5dd;
+  --rounded: .4rem;      /* For outer rounding of components */
+  --rounded-in: .25rem;   /* For inner/smaller element rounding */
+}
+
+* {
+  box-sizing: border-box;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Playwrite DE Grund', serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  background-image: url('https://www.transparenttextures.com/patterns/notebook-dark.png');
+  background-repeat: repeat;
+  background-size: auto;
+  color: var(--color-text-primary);
+}

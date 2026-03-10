@@ -1,0 +1,31 @@
+@import './typography.css';
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+:root {
+  --color-border: #9e9a91;
+  --color-text-primary: #3a3a3a;
+  --color-text-secondary: #5a5a5a;
+  --color-subtitle: #7a7a7a;
+  --color-meta: #9a9a9a;
+  --color-bg: #f5f1e8;
+  --color-bg-secondary: #ebe5da;
+  --color-bg-hover: #dfd9cd;
+  --rounded: .4rem;      /* For outer rounding of components */
+  --rounded-in: .25rem;   /* For inner/smaller element rounding */
+}
+
+* {
+  box-sizing: border-box;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Special Elite', monospace;
+}
+
+body {
+  background-color: var(--color-bg);
+  background-image: url('https://www.transparenttextures.com/patterns/paper.png');
+  background-repeat: repeat;
+  background-size: auto;
+  color: var(--color-text-primary);
+}

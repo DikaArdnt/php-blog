@@ -1,0 +1,34 @@
+@import './typography.css';
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+/* New "High-Voltage Grid" Cyberpunk Theme */
+:root {
+  --color-border: #00e5ff;      /* Electric Blue */
+  --color-text-primary: #ffffff; /* Pure White */
+  --color-text-secondary: #ff007f;/* Hot Pink */
+  --color-subtitle: #39ff14;    /* Neon Green */
+  --color-meta: #888888;        /* Lighter Gray */
+  --color-bg: #0a0a0a;          /* Near Black */
+  --color-bg-secondary: #1a1a1a;/* Dark Gray */
+  --color-bg-hover: #2a2a2a;    /* Medium Gray on Hover */
+  --rounded: .4rem;      /* For outer rounding of components */
+  --rounded-in: .25rem;   /* For inner/smaller element rounding */
+}
+
+* {
+  box-sizing: border-box;
+  border: none;
+  padding: 0;
+  margin: 0;
+  /* Updated font to Fira Code for a techy feel */
+  font-family: 'Fira Code', monospace;
+}
+
+body {
+  background-color: var(--color-bg);
+  /* A more fitting circuit-board pattern */
+  background-image: url('https://www.transparenttextures.com/patterns/techno.png');
+  background-repeat: repeat;
+  background-size: auto;
+  color: var(--color-text-primary);
+}

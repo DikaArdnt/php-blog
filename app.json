@@ -1,0 +1,22 @@
+{
+    "site_title": "PHP Blog",
+    "site_name": "PHP Blog",
+    "site_description": "A simple blog platform built with PHP.",
+    "site_tags": "PHP, Blog, AI, Content Generation",
+    "site_url": "https:\/\/blog.test",
+    "site_contact_email": "admin@blog.test",
+    "site_newsletter_email": "newsletter@blog.test",
+    "site_theme": "blackboard",
+    "head_script": "<!-- head -->",
+    "body_script": "<!-- body -->",
+    "ads_script": "<!-- ads -->",
+    "sidebar_script": "<!-- sidebar -->",
+    "per_page": "5",
+    "newsletter_current": "",
+    "newsletter_status": "finished",
+    "ai_config": {
+        "words": 1200,
+        "tone": "human, friendly, informative",
+        "prompt": ""
+    }
+}
